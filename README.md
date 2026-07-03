@@ -1,3 +1,5 @@
+![Created with Generative AI](https://img.shields.io/badge/⚠️_Created_with_Generative_AI-orange?style=flat)
+
 <p align="center">
   <!-- Transparent GIF variants so the mark adapts to GitHub's dark/light
        README themes. Same <picture> + prefers-color-scheme pattern as the
